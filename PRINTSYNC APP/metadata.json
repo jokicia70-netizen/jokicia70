@@ -1,0 +1,6 @@
+{
+  "name": "PRINTSYNC WORKSPACE",
+  "description": "Cloud-Integrated Layout & Metric Workflow v3.2 - Sistem Manajemen Order Percetakan dengan Layout Cerdas terintegrasi Supabase DB dan Cloudflare R2.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

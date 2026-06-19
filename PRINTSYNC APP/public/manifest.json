@@ -1,0 +1,18 @@
+{
+  "short_name": "PrintSync",
+  "name": "PRINTSYNC WORKSPACE",
+  "description": "Cloud-Integrated Layout & Metric Workflow v3.2",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192 256x256 384x384 512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#070B1A",
+  "theme_color": "#7C4DFF",
+  "display": "standalone",
+  "orientation": "any"
+}

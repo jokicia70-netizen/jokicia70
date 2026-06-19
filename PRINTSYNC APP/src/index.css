@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-bg-saas: #070B1A;
+  --color-surface-saas: #0E1325;
+  --color-card-saas: #131A30;
+  --color-primary-saas: #7C4DFF;
+  --color-secondary-saas: #5B8CFF;
+  --color-success-saas: #4ADE80;
+  --color-warning-saas: #FBBF24;
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #94A3B8;
+}
+
+@layer utilities {
+  .clip-circle {
+    clip-path: circle(50% at 50% 50%);
+  }
+}
+
+/* Animations and custom styles keyframes */
+@keyframes pulse-red {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.4);
+  }
+  50% {
+    transform: scale(1.03);
+    box-shadow: 0 0 0 8px rgba(239, 68, 68, 0);
+  }
+}
+
+@keyframes pulse-amber {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.4);
+  }
+  50% {
+    transform: scale(1.02);
+    box-shadow: 0 0 0 6px rgba(245, 158, 11, 0);
+  }
+}
+
+@keyframes pulse-purple {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(124, 77, 255, 0.4);
+  }
+  50% {
+    transform: scale(1.03);
+    box-shadow: 0 0 0 8px rgba(124, 77, 255, 0);
+  }
+}
+
+.pulse-red-glow {
+  animation: pulse-red 2s infinite;
+}
+
+.pulse-amber-glow {
+  animation: pulse-amber 2s infinite;
+}
+
+.pulse-purple-glow {
+  animation: pulse-purple 1.5s infinite;
+}
+
+/* Smooth zoomable transitions */
+.transition-all-custom {
+  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #070B1A;
+}
+::-webkit-scrollbar-thumb {
+  background: #1E2342;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3B3F6B;
+}
+
+/* Glassmorphism panel styling */
+.saas-glass {
+  background: rgba(14, 19, 37, 0.7);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(124, 77, 255, 0.15);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.saas-glass-card {
+  background: rgba(19, 26, 48, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(91, 140, 255, 0.08);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.saas-glass-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(124, 77, 255, 0.3);
+  box-shadow: 0 10px 25px -10px rgba(124, 77, 255, 0.3), 
+              0 0 20px 0 rgba(91, 140, 255, 0.1);
+}
+
+/* Modern buttons with micro-interaction and scale feedback */
+.btn-modern-primary {
+  background: linear-gradient(135deg, #7C4DFF 0%, #5B8CFF 100%);
+  color: #ffffff;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 14px 0 rgba(124, 77, 255, 0.25);
+}
+.btn-modern-primary:hover {
+  transform: scale(1.02) translateY(-1px);
+  box-shadow: 0 6px 20px 0 rgba(124, 77, 255, 0.4), 
+              0 0 15px 0 rgba(91, 140, 255, 0.2);
+  filter: brightness(1.1);
+}
+.btn-modern-primary:active {
+  transform: scale(0.98) translateY(0);
+}
+
+.btn-modern-secondary {
+  background: rgba(14, 19, 37, 0.8);
+  border: 1px solid rgba(124, 77, 255, 0.25);
+  color: #A3B8CC;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.btn-modern-secondary:hover {
+  transform: scale(1.02) translateY(-1px);
+  background: rgba(19, 26, 48, 0.9);
+  border-color: rgba(124, 77, 255, 0.5);
+  color: #FFFFFF;
+  box-shadow: 0 4px 12px 0 rgba(124, 77, 255, 0.15);
+}
+.btn-modern-secondary:active {
+  transform: scale(0.98) translateY(0);
+}
+
+.hover-glow-effect {
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.hover-glow-effect:hover {
+  transform: translateY(-2px);
+  border-color: rgba(124, 77, 255, 0.35);
+  box-shadow: 0 8px 20px -5px rgba(124, 77, 255, 0.2), 0 0 12px 0 rgba(91, 140, 255, 0.1);
+}
+

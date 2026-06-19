@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Deep futuristic workspace background gradient -->
+    <radialGradient id="bg-grad" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#1A183A" />
+      <stop offset="100%" stop-color="#070B1A" />
+    </radialGradient>
+    
+    <!-- Printer Cyan & Magenta workflow fusion of color -->
+    <linearGradient id="sync-cyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" />
+      <stop offset="100%" stop-color="#7C4DFF" />
+    </linearGradient>
+    
+    <linearGradient id="sync-magenta" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2E93" />
+      <stop offset="100%" stop-color="#FF8A00" />
+    </linearGradient>
+
+    <!-- Subdued grid lines -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#2D1B69" stroke-width="1.5" stroke-opacity="0.25"/>
+    </pattern>
+  </defs>
+
+  <!-- Solid Backplate with subtle curved borders -->
+  <rect width="512" height="512" rx="120" fill="url(#bg-grad)" stroke="#7C4DFF" stroke-width="4" stroke-opacity="0.3" />
+  
+  <!-- Subtle design network grid lines -->
+  <rect width="512" height="512" rx="120" fill="url(#grid)" />
+
+  <!-- Dynamic Glowing layout frame elements representing print paper alignment (A3+) -->
+  <rect x="76" y="76" width="360" height="360" rx="40" fill="none" stroke="url(#sync-cyan)" stroke-width="3" stroke-dasharray="10 15" stroke-opacity="0.4" />
+  <rect x="96" y="96" width="320" height="320" rx="30" fill="none" stroke="url(#sync-magenta)" stroke-width="2" stroke-dasharray="5 5" stroke-opacity="0.3" />
+
+  <!-- Focal synchronization / printer alignment graphic -->
+  <g transform="translate(256, 256)">
+    <!-- Outer concentric circular sync indicator -->
+    <circle r="120" fill="none" stroke="url(#sync-cyan)" stroke-dasharray="240 100" stroke-width="16" stroke-linecap="round" />
+    <circle r="90" fill="none" stroke="url(#sync-magenta)" stroke-dasharray="100 150" stroke-width="10" stroke-linecap="round" />
+
+    <!-- Isometric synced layout blocks representing sheets of paper aligned flawlessly -->
+    <g transform="rotate(45)">
+      <!-- Sheet 1 (Cyan/Indigo) -->
+      <path d="M -45 -55 L 45 -55 L 45 45 L -45 45 Z" fill="none" stroke="#00F0FF" stroke-width="10" stroke-linejoin="round" filter="drop-shadow(0 0 8px rgba(0,240,255,0.7))" />
+      <!-- Sheet 2 offset (Magenta) -->
+      <path d="M -30 -40 L 60 -40 L 60 50 L -30 50 Z" fill="none" stroke="#FF2E93" stroke-width="6" stroke-linejoin="round" stroke-opacity="0.8" filter="drop-shadow(0 0 6px rgba(255,46,147,0.5))" />
+    </g>
+
+    <!-- Synchronizer Precision dots (Print heads alignment) -->
+    <circle cx="0" cy="0" r="14" fill="#FFFFFF" />
+    <circle cx="-160" cy="0" r="8" fill="#00F0FF" />
+    <circle cx="160" cy="0" r="8" fill="#FF2E93" />
+    <circle cx="0" cy="-160" r="8" fill="#FF8A00" />
+    <circle cx="0" cy="160" r="8" fill="#7C4DFF" />
+  </g>
+</svg>

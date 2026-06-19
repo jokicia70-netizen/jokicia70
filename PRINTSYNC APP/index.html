@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistem Manajemen Order Percetakan</title>
+    <!-- FontAwesome for original Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <!-- Google Font Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Cropper.js for image editing -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.5.12/cropper.min.css" rel="stylesheet">
+    <!-- PDF.js CDN for loading PDF files in Layout Cerdas -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js"></script>
+    <!-- UTIF.js CDN for high-res TIFF export in Layout Banner -->
+    <script src="https://cdn.jsdelivr.net/npm/utif@3.0.1/UTIF.min.js"></script>
+
+    <!-- Progressive Web App Support (PWA) -->
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#070B1A" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/icon.svg" />
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker
+            .register("/service-worker.js")
+            .then((reg) => {
+              console.log("🟢 PrintSync PWA: Service Worker terdaftar sukses!", reg.scope);
+            })
+            .catch((err) => {
+              console.warn("🔴 PrintSync PWA: Registrasi Service Worker gagal:", err);
+            });
+        });
+      }
+    </script>
+  </head>
+  <body class="bg-[#0a0a0a] text-slate-300 antialiased font-sans">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
